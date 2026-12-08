@@ -1,0 +1,155 @@
+.chat-widget {
+  position: fixed;
+  right: max(16px, env(safe-area-inset-right));
+  bottom: max(16px, env(safe-area-inset-bottom));
+  z-index: 1100;
+  display: grid;
+  justify-items: end;
+  gap: 8px;
+}
+.chat-widget button {
+  cursor: pointer;
+}
+#chat-open,
+#chat-form button {
+  background: #174b39;
+  border: 0;
+  color: white;
+  border-radius: 24px;
+  padding: 13px 18px;
+}
+#chat-open {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 3px 16px #103e3440;
+}
+#chat-panel {
+  display: flex;
+  flex-direction: column;
+  width: min(380px, calc(100vw - 32px));
+  height: min(490px, calc(100dvh - 92px));
+  background: white;
+  border: 1px solid var(--edge);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 40px #103e3433;
+}
+#chat-panel[hidden] {
+  display: none;
+}
+.chat-head,
+#chat-form,
+.suggestions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px;
+}
+.chat-head {
+  background: #174b39;
+  color: white;
+  justify-content: space-between;
+}
+.chat-head small {
+  display: block;
+  margin-top: 3px;
+}
+#chat-close {
+  background: transparent;
+  color: white;
+  border: 0;
+  font-size: 1.6rem;
+  width: 42px;
+}
+#chat-log {
+  flex: 1;
+  overflow: auto;
+  padding: 12px;
+  background: #f5f7f2;
+}
+.bubble {
+  background: white;
+  border: 1px solid var(--edge);
+  padding: 10px 12px;
+  border-radius: 12px;
+  margin: 0 14px 10px 0;
+  white-space: pre-line;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.mine {
+  margin: 0 0 10px 25px;
+  background: #e5efd9;
+}
+.bubble a {
+  display: block;
+  text-decoration: underline;
+  font-weight: 600;
+  margin-top: 8px;
+}
+.suggestions {
+  flex-wrap: wrap;
+  padding-bottom: 0;
+}
+.suggestions button,
+.bubble button {
+  background: #eff5ec;
+  border: 1px solid var(--edge);
+  border-radius: 12px;
+  padding: 7px;
+  color: var(--ink);
+  font-size: 0.89rem;
+}
+.bubble button {
+  margin: 6px 4px 0 0;
+}
+#chat-form input {
+  min-width: 0;
+}
+#visit-days {
+  list-style: none;
+  padding: 0;
+}
+#visit-days li {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--edge);
+  padding: 8px 0;
+}
+footer {
+  padding-bottom: 60px;
+}
+
+.village-facts {
+  margin-block: 2rem;
+}
+#fakta-desa {
+  margin-top: 0.7rem;
+}
+#fakta-desa a {
+  display: inline-block;
+  text-decoration: underline;
+  margin: 0 1rem 0.8rem 0.25rem;
+}
+.chat-mode {
+  border-bottom: 1px solid var(--edge);
+  font-size: 0.88rem;
+  padding: 0 12px;
+}
+.chat-mode summary {
+  padding: 7px 0;
+}
+.chat-mode p {
+  margin: 4px 0 8px;
+}
+.chat-mode button {
+  padding: 6px 12px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  background: var(--pale);
+  border: 1px solid var(--edge);
+}
+#chat-log {
+  min-height: 80px;
+}

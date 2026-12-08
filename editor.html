@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1"
+    />
+    <title>Editor pengelola · Humene Siheneasi</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="content.js"></script>
+    <script defer src="format-konten.js"></script>
+    <script defer src="editor.js"></script>
+  </head>
+  <body class="editor">
+    <main class="editwrap">
+      <a class="back" href="index.html">Kembali ke portal</a>
+      <h1>Editor pengelola</h1>
+      <p>
+        Ubah konten melalui formulir. Simpan draf untuk melanjutkan
+        di peramban ini. Untuk menayangkan perubahan kepada warga,
+        unduh berkas konten lalu ganti <b>content.js</b> di folder
+        situs atau repositori GitHub Anda.
+      </p>
+      <form id="edit">
+        <fieldset id="identity">
+          <legend>Identitas dan profil</legend>
+        </fieldset>
+        <div id="groups"></div>
+        <div class="actions">
+          <button type="button" class="secondary" id="save">
+            Simpan draf</button
+          ><button class="primary" type="submit">
+            Unduh content.js
+          </button>
+        </div>
+        <p id="status" role="status"></p>
+      </form>
+    </main>
+  </body>
+</html>

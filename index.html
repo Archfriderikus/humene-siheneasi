@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1"
+    />
+    <meta name="theme-color" content="#103e34" />
+    <title>Humene Siheneasi · Portal Desa</title>
+    <link rel="stylesheet" href="assets/leaflet/leaflet.css" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="assets/leaflet/leaflet.js"></script>
+    <script defer src="content.js"></script>
+    <script defer src="app.js"></script>
+    <link rel="stylesheet" href="asisten.css" />
+    <script defer src="sumber-desa.js"></script>
+    <script defer src="fakta-desa.js"></script>
+    <script defer src="asisten.js"></script>
+    <script defer src="kunjungan.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#utama">Langsung ke konten</a>
+    <div class="top">
+      <div class="wrap">
+        <span><i data-icon="pin"></i><span data-region></span></span
+        ><span>Sumatera Utara</span>
+      </div>
+    </div>
+    <header>
+      <div class="wrap mast">
+        <a class="brand" href="#beranda"
+          ><span class="emblem" data-icon="village"></span
+          ><span
+            ><strong data-brand></strong
+            ><small>Portal Desa Digital</small></span
+          ></a
+        ><button
+          id="menu"
+          class="secondary"
+          aria-expanded="false"
+          aria-controls="nav"
+        >
+          Menu
+        </button>
+        <nav id="nav" aria-label="Navigasi utama">
+          <a href="#beranda">Beranda</a
+          ><a href="#profil">Profil Desa</a
+          ><a href="#layanan">Layanan</a
+          ><a href="#kabar">Kabar Desa</a
+          ><a class="maplink" href="#peta"
+            ><i data-icon="map"></i>Peta Desa</a
+          >
+        </nav>
+      </div>
+    </header>
+    <main id="utama">
+      <section class="hero" id="beranda">
+        <div class="wrap">
+          <div class="hero-inner">
+            <p class="eyebrow">
+              <span class="line"></span>SELAMAT DATANG DI PORTAL
+              DESA
+            </p>
+            <h1>Ya’ahowu!<br /><em>Humene Siheneasi.</em></h1>
+            <p id="intro"></p>
+            <div class="actions">
+              <a class="primary" href="#layanan"
+                ><i data-icon="grid"></i>Layanan warga</a
+              ><a class="glass" href="#peta"
+                ><i data-icon="map"></i>Jelajahi peta</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="wrap quick">
+        <p class="eyebrow green">NAVIGASI</p>
+        <h2>Akses cepat</h2>
+        <div class="cards" id="quick"></div>
+      </section>
+      <section id="layanan" class="panel">
+        <div class="wrap two">
+          <div>
+            <p class="eyebrow green">PELAYANAN</p>
+            <h2>Layanan warga</h2>
+            <p>Pilih layanan untuk membaca panduannya.</p>
+          </div>
+          <div id="services"></div>
+        </div>
+      </section>
+      <section id="peta" class="wrap section">
+        <p class="eyebrow green">JELAJAH WILAYAH</p>
+        <h2>Peta desa</h2>
+        <div class="mapbox">
+          <div class="mapinfo">
+            <label for="point">Pilih lokasi</label
+            ><select id="point"></select>
+            <h3 id="placeName"></h3>
+            <p id="placeInfo"></p>
+            <p id="coords"></p>
+            <a id="externalMap" target="_blank" rel="noopener"
+              >Buka di OpenStreetMap ↗</a
+            >
+          </div>
+          <div
+            id="map"
+            role="region"
+            aria-label="Peta interaktif lokasi terpilih"
+          ></div>
+        </div>
+      </section>
+      <section id="profil" class="panel">
+        <div class="wrap two">
+          <div>
+            <p class="eyebrow green">TENTANG DESA</p>
+            <h2 data-village></h2>
+          </div>
+          <p id="profile"></p>
+        </div>
+        <div class="wrap village-facts">
+          <h3>Desa dalam angka dan cerita</h3>
+          <div id="fakta-desa"></div>
+        </div>
+        <div class="wrap film">
+          <h3 id="judul-video">Video desa</h3>
+          <video
+            controls
+            playsinline
+            preload="none"
+            aria-labelledby="judul-video"
+            poster="assets/sampul-video.webp"
+          >
+            <source src="assets/video-desa.mp4" type="video/mp4" />
+          </video>
+          <a href="assets/video-desa.mp4">Buka berkas video</a>
+        </div>
+      </section>
+      <section id="kabar" class="wrap section">
+        <p class="eyebrow green">INFORMASI</p>
+        <h2>Kabar desa</h2>
+        <div id="news"></div>
+      </section>
+      <section class="panel" id="kunjungan">
+        <div class="wrap two">
+          <div>
+            <h2>Riwayat pengunjung</h2>
+            <p>
+              Jumlah sesi kunjungan per hari selama 7 hari terakhir
+              (WIB).
+            </p>
+          </div>
+          <div>
+            <p id="visit-status" role="status">Memuat statistik…</p>
+            <ol id="visit-days"></ol>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap mast">
+        <b data-brand></b><a href="editor.html">Editor pengelola</a>
+      </div>
+    </footer>
+    <aside class="chat-widget" aria-label="Asi, asisten desa">
+      <section id="chat-panel" hidden aria-labelledby="chat-title">
+        <header class="chat-head">
+          <div>
+            <strong id="chat-title">Asi</strong>
+            <small>Teman menjelajah Humene Siheneasi</small>
+          </div>
+          <button id="chat-close" aria-label="Tutup percakapan">
+            ×
+          </button>
+        </header>
+        <details class="chat-mode">
+          <summary>Mode percakapan</summary>
+          <p id="ai-status" role="status">
+            Mode ringan aktif. Mode AI mengunduh model sekali
+            (ratusan MB) dan memerlukan WebGPU.
+          </p>
+          <button type="button" id="ai-enable">
+            Aktifkan AI di perangkat
+          </button>
+        </details>
+        <div id="chat-log" role="log" aria-live="polite"></div>
+        <div class="suggestions" aria-label="Pertanyaan cepat">
+          <button>Jumlah penduduk</button>
+          <button>Wisata desa</button>
+          <button>Rute ke desa</button><button>Profil desa</button>
+          <button>Layanan warga</button>
+        </div>
+        <form id="chat-form">
+          <input
+            id="chat-input"
+            aria-label="Pertanyaan Anda"
+            placeholder="Tulis pertanyaan…"
+            maxlength="350"
+            required
+          />
+          <button>Kirim</button>
+        </form>
+      </section>
+      <button
+        id="chat-open"
+        aria-expanded="false"
+        aria-controls="chat-panel"
+      >
+        <svg
+          aria-hidden="true"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+        >
+          <path d="M4 4h16v12H9l-5 4zM8 8h8m-8 4h5" /></svg
+        >Tanya Asi
+      </button>
+    </aside>
+  </body>
+</html>

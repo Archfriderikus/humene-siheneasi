@@ -1,0 +1,8 @@
+name = "humene-statistik"
+main = "index.mjs"
+compatibility_date = "2025-04-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "humene-kunjungan"
+database_id = "GANTI_DENGAN_ID_D1"
